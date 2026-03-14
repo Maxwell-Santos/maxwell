@@ -30,32 +30,6 @@ export function RedesSociais({ mobile }: RedesSociaisProps) {
 
             </a>
 
-            <a href="https://api.whatsapp.com/send?phone=5511977761749&text=Me%20interessei%20pelo%20seu%20trabalho%2C%20vamos%20conversar%20%3F"
-              rel="noreferrer"
-              target="_blank"
-            >
-              <span
-                className="flex items-center p-2 bg-cards rounded-md text-green-500"
-              >
-                <WhatsAppIcon
-                  fontSize="large"
-                />
-              </span>
-            </a>
-
-            <a href="https://www.instagram.com/this_maxwell/"
-              rel="noreferrer"
-              target="_blank"
-            >
-              <span
-                className="flex items-center p-2 bg-cards rounded-md text-pink-700"
-              >
-                <InstagramIcon
-                  fontSize="large"
-                />
-              </span>
-            </a>
-
             <a href="https://www.linkedin.com/in/maxwell-santos-2ab722210"
               rel="noreferrer"
               target="_blank"
@@ -73,40 +47,6 @@ export function RedesSociais({ mobile }: RedesSociaisProps) {
         ) : (
 
           <div className='flex-col gap-3 hidden md:flex'>
-            <a href="https://api.whatsapp.com/send?phone=5511977761749&text=Me%20interessei%20pelo%20seu%20trabalho%2C%20vamos%20conversar%20%3F"
-              rel="noreferrer"
-              target="_blank"
-            >
-              <span
-                className="flex items-center p-2 text-green-500 gap-2 hover:bg-nav/10 rounded-full transition-all hover:-translate-y-1"
-              >
-                <WhatsAppIcon
-                  fontSize="large"
-                />
-              </span>
-            </a>
-
-            <a href="https://www.instagram.com/this_maxwell/"
-              rel="noreferrer"
-              target="_blank"
-            >
-              <span
-                className="flex items-center p-2 text-pink-700 gap-2 hover:bg-nav/10 rounded-full transition-all hover:-translate-y-1 group relative"
-              >
-                <InstagramIcon
-                  fontSize="large"
-                />
-                <span
-                  className="group-hover:opacity-100 opacity-0 duration-500
-                  absolute -right-[125px] top-1/2 -translate-y-1/2
-                  border border-gray-700 px-2 p-1 rounded-md
-                  text-sm"
-                >
-                  Perfil Pessoal
-                </span>
-              </span>
-            </a>
-
             <a href="https://www.linkedin.com/in/maxwell-santos-2ab722210"
               rel="noreferrer"
               target="_blank"
@@ -118,7 +58,6 @@ export function RedesSociais({ mobile }: RedesSociaisProps) {
                   fontSize="large"
                 />
               </span>
-
             </a>
           </div>
         )
