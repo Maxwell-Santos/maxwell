@@ -21,18 +21,8 @@ export function Footer() {
         <span
           className="text-sm"
         >Feito por:</span>
-        <h1>Maxwell Alves dos Santos</h1>
+        <h1>Maxwell .S</h1>
       </div>
-
-      <div>
-        <span
-          className="text-sm block"
-        >WhatsApp: (00) 00000-0000</span>
-        <span
-          className="text-sm block mt-2"
-        >Instagram: @usuario.exemplo</span>
-      </div>
-
     </footer>
   )
 }
