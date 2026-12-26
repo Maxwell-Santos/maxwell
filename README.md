@@ -1,7 +1,5 @@
 # MEU PORTFÓLIO
 
-<img src="./public/video.gif" alt="apresentação do projeto">
-
 ## Mão no código
 - [Tecnologias usadas](#tecnologias-usadas)
 - [Processo de aprendizagem](#meu-processo-de-aprendizagem)
