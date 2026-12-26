@@ -1,7 +1,6 @@
 import { useEffect } from "react"
 import Link from "next/link"
 
-import DownloadIcon from "@mui/icons-material/Download"
 import KeyboardArrowDownIcon from "@mui/icons-material/KeyboardArrowDown"
 
 import { Link as LinkScroll } from "react-scroll"
@@ -74,17 +73,6 @@ export function Intro() {
         </p>
 
         <nav className="w-full flex flex-col gap-5 mt-10">
-          <a
-            href={"/resumes/maxwell-frontend.pdf"} download
-            className="inline-block flex-1 md:w-fit text-center px-6 py-3 rounded-md
-              text-btn text-base uppercase font-roboto tracking-wider
-              transition-all border border-secondary md:bg-secondary
-              hover:bg-transparent group"
-          >
-            <DownloadIcon /> currículo
-         
-          </a>
-
           <Link href="/portfolio">
             <span
               className="flex-1 md:hidden text-center px-6 py-3 rounded-md
